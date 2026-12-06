@@ -55,15 +55,15 @@ I build Python services that take LLM agents into production for financial-servi
 <td><a href="https://github.com/Yeachan-Heo/clawhip/pulls?q=is%3Apr%20is%3Amerged%20author%3Anajy97"><img src="https://img.shields.io/badge/merged_PRs-5-8957e5?style=flat-square&logo=github&logoColor=white" alt="merged PRs 5" /></a><br /><a href="https://github.com/Yeachan-Heo/clawhip/issues?q=is%3Aissue%20author%3Anajy97"><img src="https://img.shields.io/badge/issues-1-1f6feb?style=flat-square&logo=github&logoColor=white" alt="issues 1" /></a></td>
 </tr>
 <tr>
-<td><img src="https://github.com/devswha.png?size=48" width="24" height="24" alt="" /> <a href="https://github.com/devswha/ovis"><b>devswha/ovis</b></a><br /><sub>Ovis (formerly herdr web UI): free, open-source browser and phone client for herdr. Chat and live terminal for Claude Code, Codex and every agent pane, remote PCs over SSH, web push alerts</sub></td>
-<td align="center"><a href="https://github.com/devswha/ovis/stargazers"><img src="https://img.shields.io/badge/%E2%98%85-2.3k-e3b341?style=flat-square" alt="★ 2.3k" /></a></td>
+<td><img src="https://github.com/ovis-sh.png?size=48" width="24" height="24" alt="" /> <a href="https://github.com/ovis-sh/ovis"><b>ovis-sh/ovis</b></a><br /><sub>Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.</sub></td>
+<td align="center"><a href="https://github.com/ovis-sh/ovis/stargazers"><img src="https://img.shields.io/badge/%E2%98%85-2.3k-e3b341?style=flat-square" alt="★ 2.3k" /></a></td>
 <td align="center"><img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></td>
-<td><a href="https://github.com/devswha/ovis/pulls?q=is%3Apr%20is%3Amerged%20author%3Anajy97"><img src="https://img.shields.io/badge/merged_PRs-3-8957e5?style=flat-square&logo=github&logoColor=white" alt="merged PRs 3" /></a><br /><a href="https://github.com/devswha/ovis/issues?q=is%3Aissue%20author%3Anajy97"><img src="https://img.shields.io/badge/issues-4-1f6feb?style=flat-square&logo=github&logoColor=white" alt="issues 4" /></a></td>
+<td><a href="https://github.com/ovis-sh/ovis/pulls?q=is%3Apr%20is%3Amerged%20author%3Anajy97"><img src="https://img.shields.io/badge/merged_PRs-3-8957e5?style=flat-square&logo=github&logoColor=white" alt="merged PRs 3" /></a><br /><a href="https://github.com/ovis-sh/ovis/issues?q=is%3Aissue%20author%3Anajy97"><img src="https://img.shields.io/badge/issues-4-1f6feb?style=flat-square&logo=github&logoColor=white" alt="issues 4" /></a></td>
 </tr>
 </tbody>
 </table>
 
-<sub>Merged since 2026-07-01. Updated 2026-12-05 by GitHub Actions.</sub>
+<sub>Merged since 2026-07-01. Updated 2026-12-06 by GitHub Actions.</sub>
 <!-- oss:table:end -->
 
 ### Selected contributions
@@ -184,11 +184,11 @@ I build Python services that take LLM agents into production for financial-servi
 - [#386](https://github.com/Yeachan-Heo/clawhip/pull/386) feat(webhook): verify GitHub signatures and route comment/review events
 - [#382](https://github.com/Yeachan-Heo/clawhip/pull/382) feat(github): opt-in PR review and comment notifications
 
-**[devswha/ovis](https://github.com/devswha/ovis)** (3)
+**[ovis-sh/ovis](https://github.com/ovis-sh/ovis)** (3)
 
-- [#4581](https://github.com/devswha/ovis/pull/4581) fix(prompt): show a gjc ask question whole, in its own Markdown
-- [#4020](https://github.com/devswha/ovis/pull/4020) fix(terminal): avoid herdr-core arrow-key quiet waits
-- [#3540](https://github.com/devswha/ovis/pull/3540) feat(chat): offer GJC's and omp's suggested next prompt
+- [#4581](https://github.com/ovis-sh/ovis/pull/4581) fix(prompt): show a gjc ask question whole, in its own Markdown
+- [#4020](https://github.com/ovis-sh/ovis/pull/4020) fix(terminal): avoid herdr-core arrow-key quiet waits
+- [#3540](https://github.com/ovis-sh/ovis/pull/3540) feat(chat): offer GJC's and omp's suggested next prompt
 
 </details>
 <!-- oss:details:end -->
