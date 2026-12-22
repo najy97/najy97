@@ -56,14 +56,14 @@ I build Python services that take LLM agents into production for financial-servi
 </tr>
 <tr>
 <td><img src="https://github.com/ovis-sh.png?size=48" width="24" height="24" alt="" /> <a href="https://github.com/ovis-sh/ovis"><b>ovis-sh/ovis</b></a><br /><sub>Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.</sub></td>
-<td align="center"><a href="https://github.com/ovis-sh/ovis/stargazers"><img src="https://img.shields.io/badge/%E2%98%85-2.4k-e3b341?style=flat-square" alt="★ 2.4k" /></a></td>
+<td align="center"><a href="https://github.com/ovis-sh/ovis/stargazers"><img src="https://img.shields.io/badge/%E2%98%85-2.5k-e3b341?style=flat-square" alt="★ 2.5k" /></a></td>
 <td align="center"><img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></td>
 <td><a href="https://github.com/ovis-sh/ovis/pulls?q=is%3Apr%20is%3Amerged%20author%3Anajy97"><img src="https://img.shields.io/badge/merged_PRs-3-8957e5?style=flat-square&logo=github&logoColor=white" alt="merged PRs 3" /></a><br /><a href="https://github.com/ovis-sh/ovis/issues?q=is%3Aissue%20author%3Anajy97"><img src="https://img.shields.io/badge/issues-6-1f6feb?style=flat-square&logo=github&logoColor=white" alt="issues 6" /></a></td>
 </tr>
 </tbody>
 </table>
 
-<sub>Merged since 2026-07-01. Updated 2026-12-21 by GitHub Actions.</sub>
+<sub>Merged since 2026-07-01. Updated 2026-12-22 by GitHub Actions.</sub>
 <!-- oss:table:end -->
 
 ### Selected contributions
